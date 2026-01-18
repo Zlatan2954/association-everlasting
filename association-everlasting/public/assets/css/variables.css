@@ -1,0 +1,27 @@
+:root {
+    /* Palette Principale - Extraite des images */
+    --color-primary: #1E88E5;       /* Bleu bouton "En savoir plus" */
+    --color-primary-dark: #1565C0;  /* Hover état */
+    --color-secondary: #0D47A1;     /* Header dégradé foncé */
+    --color-accent: #FFA000;        /* Touches jaunes du logo */
+    
+    /* UI Dashboard */
+    --bg-body: #F4F6F9;             /* Gris très clair fond de page */
+    --bg-card: #FFFFFF;             /* Blanc pur cartes */
+    --text-main: #333333;
+    --text-muted: #6C757D;
+    
+    /* Status Colors */
+    --success: #28a745;
+    --warning: #ffc107;
+    --danger: #dc3545;
+
+    /* Spacing & Radius */
+    --radius-md: 8px;               /* Arrondi des cartes */
+    --radius-btn: 50px;             /* Boutons arrondis comme sur la maquette */
+    --shadow-card: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+/* Reset de base pour éviter le look amateur */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; background: var(--bg-body); color: var(--text-main); }
